@@ -1,0 +1,2 @@
+# XAUUSD
+Trading bot XAUUSD
